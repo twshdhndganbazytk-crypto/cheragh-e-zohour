@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "name": "پایگاه اطلاع‌رسانی دفتر مقام معظم رهبری",
+      "url": "https://www.leader.ir/fa/rss",
+      "allowed_hosts": [
+        "www.leader.ir",
+        "leader.ir"
+      ],
+      "enabled": true
+    }
+  ],
+  "importance_keywords": [
+    "پیام مهم",
+    "بیانیه",
+    "هشدار",
+    "اطلاعیه مهم",
+    "قرآن",
+    "امام زمان",
+    "حضرت مهدی",
+    "مهدویت",
+    "ولادت",
+    "شهادت",
+    "رحلت",
+    "تسلیت"
+  ],
+  "max_age_hours": 72,
+  "min_title_chars": 12
+}
