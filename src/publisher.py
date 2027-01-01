@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
 STATE = ROOT / "state/published.json"
 TOKEN = os.getenv("EITAAYAR_TOKEN", "").strip()
-CHAT = os.getenv("EITAAYAR_CHANNEL_ID", "11352872").strip()
+CHAT = os.getenv("EITAAYAR_CHANNEL_ID", "").strip() or "11352872"
 CHANNEL_URL = "https://eitaa.com/zohoremamzman313"
 FOOTER = "🕊️ چراغی به عشق ظهور روشن کنیم 🌱 به امید طلوع خورشید ولایت"
 DRY = os.getenv("DRY_RUN", "true").lower() in ("1", "true", "yes")
