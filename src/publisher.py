@@ -18,7 +18,7 @@ STATE = ROOT / "state/published.json"
 TOKEN = os.getenv("EITAAYAR_TOKEN", "").strip()
 CHAT = os.getenv("EITAAYAR_CHANNEL_ID", "").strip() or "11352872"
 CHANNEL_URL = "https://eitaa.com/zohoremamzman313"
-FOOTER = "🕊️ چراغی به عشق ظهور روشن کنیم 🌱 به امید طلوع خورشید ولایت"
+return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
 DRY = os.getenv("DRY_RUN", "true").lower() in ("1", "true", "yes")
 LIMIT = max(1, min(int(os.getenv("MAX_POSTS_PER_RUN", "2")), 5))
 
